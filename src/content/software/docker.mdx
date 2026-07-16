@@ -1,0 +1,58 @@
+---
+id: docker-desktop
+slug: docker
+name: Docker Desktop
+icon: /software/docker/logo.svg
+cover: /software/docker/screenshots/1.svg
+category:
+  - 开发工具
+  - 系统工具
+tags:
+  - 容器
+  - DevOps
+  - 环境管理
+version: 4.43.1
+platform:
+  - Windows
+  - macOS
+  - Linux
+language:
+  - English
+license: Personal
+developer: Docker, Inc.
+officialWebsite: https://www.docker.com
+downloadUrl: https://www.docker.com/products/docker-desktop/
+size: 620 MB
+publishDate: "2013-03-20"
+updateDate: "2026-06-08"
+featured: true
+description: 在桌面环境中管理容器、镜像、网络与开发服务，让项目环境更容易复现。
+screenshots:
+  - /software/docker/screenshots/1.svg
+  - /software/docker/screenshots/2.svg
+installGuide: Windows 建议使用 WSL 2 后端，并限制 Docker 可用内存；项目数据优先放在 Linux 文件系统内。
+myNote: 环境一致性很有价值，但桌面版资源占用不低，不使用时可以退出后台服务。
+---
+
+## 软件介绍
+
+Docker Desktop 为本地开发提供容器运行时、Compose、镜像管理和可视化面板，适合快速启动依赖复杂的项目环境。
+
+## 主要功能
+
+- 管理容器、镜像、卷与网络
+- 使用 Docker Compose 编排多服务环境
+- 集成 Kubernetes 与扩展能力
+- 查看日志、资源占用和运行状态
+
+## 我的使用体验
+
+最适合解决“在我机器上可以运行”的环境差异。维护镜像时要注意清理无用缓存，并避免把密钥直接写入镜像层。
+
+## 更新日志
+
+### 4.43.1
+
+- 提升 Compose 启动稳定性
+- 修复 WSL 网络相关问题
+- 优化镜像存储与资源统计
